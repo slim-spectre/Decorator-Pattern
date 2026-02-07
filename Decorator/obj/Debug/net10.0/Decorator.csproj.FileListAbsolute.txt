@@ -1,0 +1,14 @@
+D:\Programming\C#\less2\ConsoleApp19\Decorator\bin\Debug\net10.0\Decorator.exe
+D:\Programming\C#\less2\ConsoleApp19\Decorator\bin\Debug\net10.0\Decorator.deps.json
+D:\Programming\C#\less2\ConsoleApp19\Decorator\bin\Debug\net10.0\Decorator.runtimeconfig.json
+D:\Programming\C#\less2\ConsoleApp19\Decorator\bin\Debug\net10.0\Decorator.dll
+D:\Programming\C#\less2\ConsoleApp19\Decorator\bin\Debug\net10.0\Decorator.pdb
+D:\Programming\C#\less2\ConsoleApp19\Decorator\obj\Debug\net10.0\Decorator.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming\C#\less2\ConsoleApp19\Decorator\obj\Debug\net10.0\Decorator.AssemblyInfoInputs.cache
+D:\Programming\C#\less2\ConsoleApp19\Decorator\obj\Debug\net10.0\Decorator.AssemblyInfo.cs
+D:\Programming\C#\less2\ConsoleApp19\Decorator\obj\Debug\net10.0\Decorator.csproj.CoreCompileInputs.cache
+D:\Programming\C#\less2\ConsoleApp19\Decorator\obj\Debug\net10.0\Decorator.dll
+D:\Programming\C#\less2\ConsoleApp19\Decorator\obj\Debug\net10.0\refint\Decorator.dll
+D:\Programming\C#\less2\ConsoleApp19\Decorator\obj\Debug\net10.0\Decorator.pdb
+D:\Programming\C#\less2\ConsoleApp19\Decorator\obj\Debug\net10.0\Decorator.genruntimeconfig.cache
+D:\Programming\C#\less2\ConsoleApp19\Decorator\obj\Debug\net10.0\ref\Decorator.dll
